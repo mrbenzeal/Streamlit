@@ -78,7 +78,7 @@ pip install streamlit torch transformers
 ### 4. Run the application
 
 ```bash
-streamlit run Streamlit_App.py
+py -m streamlit run Streamlit_App.py
 ```
 
 The application will open in your browser.
